@@ -1,0 +1,164 @@
+/* Custom Global Setup & Colors */
+:root {
+    --bg-dark-hero: #0f172a; /* Slate 900 Dark */
+    --accent-color: #0ea5e9; /* Sky Blue Highlight */
+    --dark-card: #1e293b; /* Slate 800 for dark mode elements */
+    --text-title: #334155; /* Slate 700 text color */
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    color: #475569;
+    scroll-behavior: smooth;
+    background-color: #ffffff;
+}
+
+/* Custom Accents */
+.text-accent {
+    color: var(--accent-color);
+}
+
+.btn-accent {
+    background-color: var(--accent-color);
+    color: #fff;
+    border: none;
+    padding: 10px 24px;
+    transition: all 0.3s ease;
+}
+
+.btn-accent:hover {
+    background-color: #0284c7;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.bg-dark-accent {
+    background-color: #334155 !important;
+    font-weight: 500;
+}
+
+/* Heading Underlines Accent Layout */
+.section-title {
+    position: relative;
+    padding-bottom: 12px;
+    color: #1e293b;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 4px;
+    background-color: var(--accent-color);
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+/* Hero Elements Customizations */
+#hero {
+    min-height: 90vh;
+    background: linear-gradient(rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.95)), 
+                url('https://images.unsplash.com/photo-1542831371-29b0f74f9713?q=80&w=1470') no-repeat center center/cover;
+    padding: 100px 0;
+}
+
+.profile-thumb {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--accent-color);
+    transition: transform 0.4s ease;
+}
+
+.profile-thumb:hover {
+    transform: rotate(5px) scale(1.05);
+}
+
+/* Section Spacing Padding */
+section {
+    padding: 90px 0;
+}
+
+/* Skill Boxes styling */
+.bg-dark-card {
+    background-color: var(--dark-card);
+}
+
+.skill-box {
+    transition: transform 0.3s ease, border-color 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.skill-box:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent-color);
+}
+
+/* Work Experience Custom Setup */
+.text-dark-title {
+    color: var(--text-title);
+}
+
+.custom-list li {
+    margin-bottom: 10px;
+    position: relative;
+}
+
+/* Project Cards Hover Animation Features */
+.project-card {
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-img {
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(15, 23, 42, 0.1) !important;
+}
+
+.project-card:hover .project-img {
+    transform: scale(1.06);
+}
+
+/* Achievements dynamic zoom layouts */
+.achieve-box {
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.achieve-box:hover {
+    transform: scale(1.05);
+}
+
+/* Contact Hover Accent Icons */
+.hover-accent:hover {
+    color: var(--accent-color) !important;
+    transition: color 0.2s ease-in-out;
+}
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 1s ease-out forwards;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+    100% { transform: scale(1); }
+}
+
+.animate-pulse:hover {
+    animation: pulse 1.5s infinite;
+}
